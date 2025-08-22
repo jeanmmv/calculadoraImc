@@ -40,10 +40,27 @@ const TabelaIMC=(resultado)=>{
     }
 }
 
-function Resultado() {
+//destruct
+function Resultado({resultado}) {
     return(
-        <>
-        </>
+        <div>
+            <div className="resultado">
+                <h2>
+                    Seu IMC é de <span>{resultado}</span>
+                </h2>
+            </div>
+            <table className='tabela'>
+                <thead className='tableHeader'>
+                    <tr>
+                        <th>Classificação</th>
+                        <td>IMC</td>
+                    </tr>
+                </thead>
+                <tbody className='tabelaBody'>
+                    <tr>{TabelaIMC(resultado)}</tr>
+                </tbody>
+            </table>
+        </div>
     )
 }
 export default Resultado
